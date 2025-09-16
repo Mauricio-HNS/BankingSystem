@@ -1,0 +1,12 @@
+C:\projetos\BankingSystem\BankingSystem.Domain\obj\Debug\net9.0\BankingSystem.Domain.csproj.AssemblyReference.cache
+C:\projetos\BankingSystem\BankingSystem.Domain\obj\Debug\net9.0\BankingSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\projetos\BankingSystem\BankingSystem.Domain\obj\Debug\net9.0\BankingSystem.Domain.AssemblyInfoInputs.cache
+C:\projetos\BankingSystem\BankingSystem.Domain\obj\Debug\net9.0\BankingSystem.Domain.AssemblyInfo.cs
+C:\projetos\BankingSystem\BankingSystem.Domain\obj\Debug\net9.0\BankingSystem.Domain.csproj.CoreCompileInputs.cache
+C:\projetos\BankingSystem\BankingSystem.Domain\bin\Debug\net9.0\BankingSystem.Domain.deps.json
+C:\projetos\BankingSystem\BankingSystem.Domain\bin\Debug\net9.0\BankingSystem.Domain.dll
+C:\projetos\BankingSystem\BankingSystem.Domain\bin\Debug\net9.0\BankingSystem.Domain.pdb
+C:\projetos\BankingSystem\BankingSystem.Domain\obj\Debug\net9.0\BankingSystem.Domain.dll
+C:\projetos\BankingSystem\BankingSystem.Domain\obj\Debug\net9.0\refint\BankingSystem.Domain.dll
+C:\projetos\BankingSystem\BankingSystem.Domain\obj\Debug\net9.0\BankingSystem.Domain.pdb
+C:\projetos\BankingSystem\BankingSystem.Domain\obj\Debug\net9.0\ref\BankingSystem.Domain.dll

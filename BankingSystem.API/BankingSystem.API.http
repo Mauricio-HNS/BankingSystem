@@ -1,0 +1,37 @@
+@BankingSystem.API_HostAddress = http://localhost:5063
+
+### Criar uma transação (depósito)
+POST {{BankingSystem.API_HostAddress}}/transactions
+Content-Type: application/json
+Accept: application/json
+
+{
+  "accountId": "00000000-0000-0000-0000-000000000001",
+  "monto": 100.0,
+  "tipo": "Deposito"
+}
+
+###
+
+### Criar uma transação (saque)
+POST {{BankingSystem.API_HostAddress}}/transactions
+Content-Type: application/json
+Accept: application/json
+
+{
+  "accountId": "00000000-0000-0000-0000-000000000001",
+  "monto": 50.0,
+  "tipo": "Retiro"
+}
+
+###
+
+### Listar transações por tipo
+GET {{BankingSystem.API_HostAddress}}/transactions?tipo=Deposito
+Accept: application/json
+
+###
+
+### Consultar saldo de uma conta
+GET {{BankingSystem.API_HostAddress}}/accounts/00000000-0000-0000-0000-000000000001
+Accept: application/json

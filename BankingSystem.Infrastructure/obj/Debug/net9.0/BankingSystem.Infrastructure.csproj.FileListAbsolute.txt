@@ -1,0 +1,17 @@
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\obj\Debug\net9.0\BankingSystem.Infrastructure.csproj.AssemblyReference.cache
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\obj\Debug\net9.0\BankingSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\obj\Debug\net9.0\BankingSystem.Infrastructure.AssemblyInfoInputs.cache
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\obj\Debug\net9.0\BankingSystem.Infrastructure.AssemblyInfo.cs
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\obj\Debug\net9.0\BankingSystem.Infrastructure.csproj.CoreCompileInputs.cache
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\bin\Debug\net9.0\BankingSystem.Infrastructure.deps.json
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\bin\Debug\net9.0\BankingSystem.Infrastructure.runtimeconfig.json
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\bin\Debug\net9.0\BankingSystem.Infrastructure.dll
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\bin\Debug\net9.0\BankingSystem.Infrastructure.pdb
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\bin\Debug\net9.0\BankingSystem.Domain.dll
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\bin\Debug\net9.0\BankingSystem.Domain.pdb
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\obj\Debug\net9.0\BankingS.E7F5906C.Up2Date
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\obj\Debug\net9.0\BankingSystem.Infrastructure.dll
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\obj\Debug\net9.0\refint\BankingSystem.Infrastructure.dll
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\obj\Debug\net9.0\BankingSystem.Infrastructure.pdb
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\obj\Debug\net9.0\BankingSystem.Infrastructure.genruntimeconfig.cache
+C:\projetos\BankingSystem\BankingSystem.Infrastructure\obj\Debug\net9.0\ref\BankingSystem.Infrastructure.dll
